@@ -11,9 +11,9 @@ const live = new URL(prefix, 'https://rvkaushik15.github.io')
 const required = [
   'index.html', 'sw.js', 'manifest.webmanifest', 'icon.svg', 'icon-192.png', 'icon-512.png',
   'licenses.txt', 'models/LICENSE.txt', 'models/NOTICE.txt',
-  'models/pose_lite_v1.task', 'models/selfie_v1.tflite',
-  ...['editorial', 'knit', 'silk', 'person', 'rust', 'stripe', 'sage'].flatMap(stem => [stem + '.webp', stem + '-sm.webp']),
-  ...['rust', 'stripe', 'sage'].flatMap(stem => [stem + '-fit.webp', stem + '-fit-sm.webp']),
+  'models/pose_lite_v1.task', 'models/selfie_v1.tflite', 'full-hero.webp',
+  ...['editorial', 'knit', 'silk', 'person', 'full', 'anarkali', 'lehenga', 'trouser', 'choli', 'rust', 'stripe', 'sage'].flatMap(stem => [stem + '.webp', stem + '-sm.webp']),
+  ...['rust', 'stripe', 'sage', 'anarkali', 'lehenga', 'trouser'].flatMap(stem => [stem + '-fit.webp', stem + '-fit-sm.webp']),
 ]
 const approvedModels = {
   'models/pose_lite_v1.task': '59929e1d1ee95287735ddd833b19cf4ac46d29bc7afddbbf6753c459690d574a',
