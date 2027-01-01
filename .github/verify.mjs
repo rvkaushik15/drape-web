@@ -12,8 +12,8 @@ const required = [
   'index.html', 'sw.js', 'manifest.webmanifest', 'icon.svg', 'icon-192.png', 'icon-512.png',
   'licenses.txt', 'models/LICENSE.txt', 'models/NOTICE.txt',
   'models/pose_lite_v1.task', 'models/selfie_v1.tflite',
-  ...['editorial', 'knit', 'silk', 'person', 'rust', 'stripe'].flatMap(stem => [stem + '.webp', stem + '-sm.webp']),
-  'rust-fit.webp', 'stripe-fit.webp',
+  ...['editorial', 'knit', 'silk', 'person', 'rust', 'stripe', 'sage'].flatMap(stem => [stem + '.webp', stem + '-sm.webp']),
+  'rust-fit.webp', 'stripe-fit.webp', 'sage-fit.webp',
 ]
 const approvedModels = {
   'models/pose_lite_v1.task': '59929e1d1ee95287735ddd833b19cf4ac46d29bc7afddbbf6753c459690d574a',
